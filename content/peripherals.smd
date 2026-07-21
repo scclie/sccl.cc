@@ -13,7 +13,7 @@
 <div class="peripherals-content">
   <div class="peripheral-section">
     <span class="peripheral-label">OS:</span>
-    <span class="peripheral-value">NixOs 26.05 (linux 6.18.8), niri (Wayland)</span>
+    <span class="peripheral-value">NixOs 26.05 (linux 7.1.0), niri 26.04 (Wayland)</span>
   </div>
   <div class="peripheral-section">
     <span class="peripheral-label">CPU:</span>
@@ -29,7 +29,7 @@
   </div>
   <div class="peripheral-section">
     <span class="peripheral-label">Storage:</span>
-    <span class="peripheral-value">512GiB NVMe + 1312GiB Sata3 SSD</span>
+    <span class="peripheral-value">512GiB NVMe + 1312GiB Sata3 SSD's</span>
   </div>
   <div class="peripheral-section">
     <span class="peripheral-label">Display 0:</span>

@@ -5,20 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title :text="$page.title"></title>
   <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAAXNSR0IArs4c6QAAABhQTFRFKSkpmU41VYM2CwsL////AAAAAAAAAAAAIAoGTQAAAAh0Uk5T////////AP9gpa+mAAAASUlEQVQokWNgwwMYhp0kMwqgjyQrCiBekhkDECsJBEwogI1oSZAACwsrKwsLiCRVEsNQIiRhgoxQQLokwlCo0QQlMUMOGn54JQE/mw6R8+v/XAAAAABJRU5ErkJggg==">
-  <meta name="description" :content="$page.custom.get('description')">
+  <meta name="description" content="$page.custom.get('description')">
   <link rel="canonical" :href="$page.link()">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="sccl.cc">
-  <meta property="og:title" :content="$page.title">
-  <meta property="og:description" :content="$page.custom.get('description')">
+  <meta property="og:title" content="$page.title">
+  <meta property="og:description" content="$page.custom.get('description')">
   <meta property="og:image" content="https://sccl.cc/img/og-contacts.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/png">
-  <meta property="og:url" :content="$page.link()">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" :content="$page.title">
-  <meta name="twitter:description" :content="$page.custom.get('description')">
+  <meta property="og:url" content="$site.host_url.addPath($page.link())">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="$page.title">
+  <meta name="twitter:description" content="$page.custom.get('description')">
+  <meta name="twitter:image" content="https://sccl.cc/img/og-contacts.png">
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
     :root{--nord0:#2e3440;--nord1:#3b4252;--nord3:#4c566a;--nord4:#d8dee9;--nord8:#88c0d0;--nord11:#bf616a;--nord13:#ebcb8b;--nord14:#a3be8c;--nord15:#b48ead;--bg:var(--nord0);--fg:var(--nord4);--fg-dim:var(--nord3)}

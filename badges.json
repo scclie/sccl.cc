@@ -38,6 +38,12 @@
         "file": "3.gif"
       },
       {
+        "href": "https://gif.sccl.cc",
+        "alt": "gif.sccl.cc",
+        "local": "../img/88x31_gifscclcc.png",
+        "file": "7.png"
+      },
+      {
         "href": "https://nixos.org",
         "alt": "nixos.org",
         "local": "../img/made_with_NixOS.png",
